@@ -1,11 +1,11 @@
 {
-  "versao": "2026.12.01.0929",
-  "arquivo": "atualizacao-2026.12.01.0929.json",
-  "sha256": "993c1ee1846f165431261e31b3dacbff9fa6190b1146b33e59ff0783dabb6b1e",
-  "tamanho": 202237,
-  "publicada": "2026-12-01T12:29:22.124Z",
+  "versao": "2026.12.09.1049",
+  "arquivo": "atualizacao-2026.12.09.1049.json",
+  "sha256": "80c484bf80f293d8f016e41f20033f383729957560b70f32421c002590de46b0",
+  "tamanho": 206088,
+  "publicada": "2026-12-09T13:49:31.639Z",
   "novidades": [
-    "Novo sistema de fidelidade e pontos"
+    "Atualizcoess de licença"
   ],
-  "assinatura": "v1BiuJodqArzv3US6Sbsqd1c3Nq2WXGx05u7NUXUG8wQwRCrZhyuVz5Ardr-1lnJOtASO0egiIGZN-MiwDUPAw"
+  "assinatura": "1fKKCOjmHbUL86Ucf6yYp51F_VWipiBX1jXmKwZF95H3cvysmjLQp6Wy7bNPsjLGGgSPV7ec-Wa0yqewUM2MCw"
 }
