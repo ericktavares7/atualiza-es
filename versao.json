@@ -1,11 +1,11 @@
 {
-  "versao": "2026.12.18.2333",
-  "arquivo": "atualizacao-2026.12.18.2333.json",
-  "sha256": "12d128e5ef3bc382cdc5d2144eb630424ced7d4d0a47a8613a1314e2a3f86265",
-  "tamanho": 208304,
-  "publicada": "2026-12-19T02:33:40.885Z",
+  "versao": "2026.12.19.1734",
+  "arquivo": "atualizacao-2026.12.19.1734.json",
+  "sha256": "6db35949387cbc3f93954ab66f5d6851821ddcbfc6d9c8377b4d6781ba0bcf1c",
+  "tamanho": 208648,
+  "publicada": "2026-12-19T20:34:30.154Z",
   "novidades": [
-    "Correções de bugs"
+    "Atualização rotina"
   ],
-  "assinatura": "Dg8wVb3fnqbdRCWvQpQUXdYoz2sETd2VYxDbsxoq7ksPTkGT-twV4VBuVAP1gade-M4uipJknVsAG2IBZqZsCw"
+  "assinatura": "n0TS5YQbIg6m4brTdMNDvD4flz5QLg_l5tgANhF_-dwZwV196S6wVsq5Jb8etj-DFSYNgBm20DUwJI83d7JFDg"
 }
