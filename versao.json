@@ -1,11 +1,11 @@
 {
-  "versao": "2026.12.19.1734",
-  "arquivo": "atualizacao-2026.12.19.1734.json",
-  "sha256": "6db35949387cbc3f93954ab66f5d6851821ddcbfc6d9c8377b4d6781ba0bcf1c",
-  "tamanho": 208648,
-  "publicada": "2026-12-19T20:34:30.154Z",
+  "versao": "2026.12.20.1446",
+  "arquivo": "atualizacao-2026.12.20.1446.json",
+  "sha256": "ef6f40523314f2a3057e26523afe0ba7ebb0f3469ff52eabec5bb48e949c1e8d",
+  "tamanho": 209224,
+  "publicada": "2026-12-20T17:46:28.202Z",
   "novidades": [
-    "Atualização rotina"
+    "."
   ],
-  "assinatura": "n0TS5YQbIg6m4brTdMNDvD4flz5QLg_l5tgANhF_-dwZwV196S6wVsq5Jb8etj-DFSYNgBm20DUwJI83d7JFDg"
+  "assinatura": "YFHHEmuBd74WxaL1-Umuh3whtrcJjDzdPYk7_MLPaR2QH6j2x3lXlc3vLLawVv_C1MboqFRRGRxpefTrRZsgDQ"
 }
