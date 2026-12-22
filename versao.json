@@ -1,11 +1,11 @@
 {
-  "versao": "2026.12.20.1446",
-  "arquivo": "atualizacao-2026.12.20.1446.json",
-  "sha256": "ef6f40523314f2a3057e26523afe0ba7ebb0f3469ff52eabec5bb48e949c1e8d",
-  "tamanho": 209224,
-  "publicada": "2026-12-20T17:46:28.202Z",
+  "versao": "2026.12.22.1021",
+  "arquivo": "atualizacao-2026.12.22.1021.json",
+  "sha256": "94184ba4c7d5739d53b2278b43f87d2e33797b4e29c131ab4b45a59ed2cad0cb",
+  "tamanho": 215172,
+  "publicada": "2026-12-22T13:21:51.794Z",
   "novidades": [
-    "."
+    "Atualização para acaiterias , sistema de comanda."
   ],
-  "assinatura": "YFHHEmuBd74WxaL1-Umuh3whtrcJjDzdPYk7_MLPaR2QH6j2x3lXlc3vLLawVv_C1MboqFRRGRxpefTrRZsgDQ"
+  "assinatura": "ip5vuIDGjg-vG-mo4_ub4wNN0yuZp9C0JVtIS_OgDHzLK5HAgjjsIvC6Le4qCX9fwLqdbFANODgOEdCnFIyZBQ"
 }
