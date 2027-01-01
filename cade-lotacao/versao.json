@@ -1,12 +1,12 @@
 {
-  "versao": "1.0.4",
-  "apk": "https://raw.githubusercontent.com/ericktavares7/atualiza-es/main/cade-lotacao/cade-lotacao-1.0.4.apk",
-  "sha256": "f9060df99d66e8facb1dc7479feb00fe87b9b78cec067231d3d33ff5dcb4a156",
-  "tamanho": 18745348,
-  "publicada": "2027-01-01T11:35:06.301418Z",
+  "versao": "1.0.5",
+  "apk": "https://raw.githubusercontent.com/ericktavares7/atualiza-es/main/cade-lotacao/cade-lotacao-1.0.5.apk",
+  "sha256": "53a9a341d309dbd218783d5d7d6d76925da551a2fe7468987278c6f7aa4cc9da",
+  "tamanho": 18745356,
+  "publicada": "2027-01-01T11:44:27.792863Z",
   "novidades": [
-    "Volta da lotação aparece para o passageiro",
-    "Mapa do motorista abre de perto no carro e recentraliza a cada parada"
+    "Consulta de atualização ao abrir e ao voltar ao app, também logado",
+    "Aviso de nova versão aparece em qualquer tela"
   ],
-  "assinatura": "6VqyC8yPd4pFibnsWIEY0ej5sREDNowFH-q2RDNxzYnk_VTPnHJyaSINIfLyNHeaPxoEgUSBsTGvATThTq-PDQ=="
+  "assinatura": "2hQQzRVkjqX5IzhZp2JrYZ7QErsssca0eSMvRvsYUK8N5fNb5rTFPPKWa9qpjcFS9tdrn10FUKUvY0pVuPbTDg=="
 }
