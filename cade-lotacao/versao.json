@@ -1,13 +1,13 @@
 {
-  "versao": "1.0.2",
-  "apk": "https://raw.githubusercontent.com/ericktavares7/atualiza-es/main/cade-lotacao/cade-lotacao-1.0.2.apk",
-  "sha256": "ad35c98974adb37325d8a60c2ec472b2243adfccf48b63fa618c4e8a4e805f5d",
-  "tamanho": 18745592,
-  "publicada": "2027-01-01T03:12:33.642177Z",
+  "versao": "1.0.3",
+  "apk": "https://raw.githubusercontent.com/ericktavares7/atualiza-es/main/cade-lotacao/cade-lotacao-1.0.3.apk",
+  "sha256": "1eb93de36f3d251ca30c7de2b716134546c01fa1e76a821dff0f8af826f1bc2e",
+  "tamanho": 18745348,
+  "publicada": "2027-01-01T03:26:47.120302Z",
   "novidades": [
-    "Entrada por conta: passageiro ou motorista, com troca de conta",
-    "Painel do motorista com ganhos, passageiros por parada e quem espera em cada parada",
-    "Passageiro escolhe a parada de espera e vê as lotações perto"
+    "Tour guiado ao abrir, com opção de pular e botão ? para rever",
+    "Tutoriais antigos removidos",
+    "Painel do motorista respeita a barra do celular (total de passageiros não é mais cortado)"
   ],
-  "assinatura": "r6wsmGwqYs1TJqWIRFetKnRrt59k_BGhj8cBO8EfsABw0ggNbcLH0QgGfR4HByridQr52otQQfk_aQA8tOojDw=="
+  "assinatura": "ePjqQRpMMPfLWHpAHzAcfhRDKuigltlQ9WhJMUzlTk14aMbDNmGrcjgFU1zOhtN7U7qJagJ4svpMZv8sslkoDw=="
 }
