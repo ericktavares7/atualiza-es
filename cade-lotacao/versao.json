@@ -1,0 +1,13 @@
+{
+  "versao": "1.0.1",
+  "apk": "https://raw.githubusercontent.com/ericktavares7/atualiza-es/main/cade-lotacao/cade-lotacao-1.0.1.apk",
+  "sha256": "11b867264df0cef4944ca1f45fad28d6332548873245ef1dd1d96babbbb2fa11",
+  "tamanho": 18614004,
+  "publicada": "2027-01-01T02:50:05.168802Z",
+  "novidades": [
+    "Mapa com ruas reais (OpenStreetMap)",
+    "Cadastro do motorista com paradas da rota",
+    "Verificação de atualização pela internet"
+  ],
+  "assinatura": "44sdDSWdKrWP2d6Z8fbJ7WhV0TibNYCS1y-lYwqDMmjgN07eefJph6GZSdBZyHvPyNQgtfTFjSdYMFCVK8esCA=="
+}
